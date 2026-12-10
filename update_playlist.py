@@ -84,7 +84,6 @@ def clean_text(text: str) -> str:
 
 
 def extract_numbers(text: str) -> set[str]:
-    # রেজোলিউশন সংখ্যা বাদ দিয়ে আসল চ্যানেল নম্বর বের করা
     filtered = re.sub(r"\b(1080p?|1080i|720p?|480p?|576i?|2160p?|4k)\b", " ", (text or "").lower())
     return set(re.findall(r"\b\d+\b", filtered))
 
@@ -96,7 +95,6 @@ def similarity_score(a: str, b: str) -> float:
     if ca == cb:
         return 1.0
 
-    # দুটো নামেই যদি আলাদা সংখ্যা থাকে (যেমন 1 বনাম 2), তবে ভুল ম্যাচ ঠেকানো
     na, nb = extract_numbers(a), extract_numbers(b)
     if na and nb and not (na & nb):
         return 0.0
@@ -111,14 +109,12 @@ def similarity_score(a: str, b: str) -> float:
         min_len = min(len(tokens_a), len(tokens_b))
         token_ratio = overlap / min_len
 
-    # এক নাম অন্য নামের ভেতরে থাকলে (যেমন "9xm" বনাম "9xm music") বোনাস স্কোর
     contains_bonus = 0.0
     if ca in cb or cb in ca:
         contains_bonus = 0.08
 
     score = max(seq_ratio, token_ratio * 0.92) + contains_bonus
 
-    # এক পাশে "24" থাকলে সামান্য অ্যাডজাস্টমেন্ট, কিন্তু সম্পূর্ণ ব্লক নয়
     if bool("24" in na) != bool("24" in nb):
         score -= 0.05
 
@@ -152,7 +148,6 @@ def is_working(url: str) -> bool:
         "Accept": "*/*",
     }
 
-    # ১ম ধাপ: আংশিক ডেটা পড়ে আসল স্ট্রিম বা প্লেলিস্ট কি না যাচাই
     try:
         req = urllib.request.Request(
             url,
@@ -185,7 +180,6 @@ def is_working(url: str) -> bool:
     except Exception:
         pass
 
-    # ২য় ধাপ: Range সাপোর্ট না করলে HEAD দিয়ে স্ট্যাটাস যাচাই
     try:
         req = urllib.request.Request(url, method="HEAD", headers=headers)
         with urllib.request.urlopen(req, timeout=REQUEST_TIMEOUT) as resp:
@@ -198,7 +192,7 @@ def is_working(url: str) -> bool:
 
 def parse_existing_playlist(path: str) -> tuple[list[str], list[dict]]:
     if not os.path.exists(path):
-        return ["#EXTM3U", ""], []
+        return ["#EXTM3U"], []
 
     with open(path, "r", encoding="utf-8", errors="ignore") as f:
         lines = f.read().splitlines()
@@ -209,7 +203,8 @@ def parse_existing_playlist(path: str) -> tuple[list[str], list[dict]]:
     saw_first_extinf = False
 
     while i < len(lines):
-        line = lines[i].strip()
+        raw_line = lines[i]
+        line = raw_line.strip()
         if line.startswith("#EXTINF"):
             saw_first_extinf = True
             name_m = re.search(r'tvg-name="([^"]*)"', line)
@@ -231,7 +226,9 @@ def parse_existing_playlist(path: str) -> tuple[list[str], list[dict]]:
             entries.append({"name": name, "logo": logo, "group": group, "url": url})
         else:
             if not saw_first_extinf:
-                header_lines.append(lines[i])
+                # পুরোনো জমা হওয়া "# Last Updated (UTC): ..." লাইনগুলো বাদ দেওয়া
+                if not re.match(r"^#\s*Last Updated\b", line, flags=re.IGNORECASE) and line:
+                    header_lines.append(line)
             i += 1
 
     if not header_lines or not header_lines[0].strip().startswith("#EXTM3U"):
@@ -283,18 +280,15 @@ def main():
         print(f"⚠️ {BASE_PLAYLIST_PATH} খালি বা পাওয়া যায়নি। আগে বেস প্লেলিস্ট ফাইল রাখুন।")
         return
 
-    # ১. আউটপুট প্লেলিস্টের প্রতিটি চ্যানেলের বর্তমান URL সচল কি না চেক করা
     existing_urls = list({e["url"] for e in entries if e["url"]})
     print(f"🔍 Checking {len(existing_urls)} existing channel links in {BASE_PLAYLIST_PATH}...")
     with concurrent.futures.ThreadPoolExecutor(max_workers=MAX_WORKERS) as ex:
         existing_status = dict(zip(existing_urls, ex.map(is_working, existing_urls)))
 
-    # শুধু যেগুলো সচল নয় (dead / empty / broken), সেগুলোকে রিপ্লেস তালিকায় নেওয়া
     dead_entries = [e for e in entries if not existing_status.get(e["url"], False)]
     working_count = len(entries) - len(dead_entries)
     print(f"✅ Working: {working_count} | 🔄 Dead / Need replacement: {len(dead_entries)}")
 
-    # ২. প্রয়োজন অনুযায়ী সোর্স পুল লোড করা (ডেড চ্যানেলের সচল স্ট্রিমের জন্য অথবা FORCE_CUSTOM_LOGO_ALWAYS=False হলে সোর্স লোগোর জন্য)
     active_urls = [u.strip() for u in M3U_SOURCES[:10] if u and u.strip()]
     source_working = []
     source_logo_pool = []
@@ -318,7 +312,6 @@ def main():
             source_working = [c for c in raw_pool if pool_status.get(c["url"], False)]
             print(f"⚡ Verified working channels in sources: {len(source_working)}")
 
-    # ৩. শুধু ডেড চ্যানেলগুলোর জন্য সোর্স থেকে সচল স্ট্রিম এনে বসানো
     for e in dead_entries:
         best_score = 0.0
         best_match = None
@@ -336,11 +329,18 @@ def main():
         else:
             print(f"   ❌ No working match found for [{e['group']}] {e['name']} (kept existing)")
 
-    # ৪. ফাইল লেখার সময় True হলে কাস্টম লোগো, False হলে সোর্সের নিজস্ব লোগো / আগের নিজস্ব লোগো
     now = datetime.now(timezone.utc)
-    out_lines = list(header_lines)
-    out_lines.append(f"# Last Updated (UTC): {now.strftime('%Y-%m-%d %H:%M')}")
-    out_lines.append("")
+    clean_headers = [
+        h for h in header_lines
+        if h.strip() and not re.match(r"^#\s*Last Updated\b", h.strip(), flags=re.IGNORECASE)
+    ]
+    if not clean_headers or not clean_headers[0].startswith("#EXTM3U"):
+        clean_headers = ["#EXTM3U"]
+
+    out_lines = [
+        clean_headers[0],
+        f"# Last Updated (UTC): {now.strftime('%Y-%m-%d %H:%M')}",
+    ]
 
     for e in entries:
         if FORCE_CUSTOM_LOGO_ALWAYS and CUSTOM_LOGO_URL:
