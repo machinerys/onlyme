@@ -1,26 +1,5 @@
 #EXTM3U
-# Last Updated (UTC): 2026-12-09 17:03
-
-# Last Updated (UTC): 2026-12-09 17:19
-
-# Last Updated (UTC): 2026-12-09 17:51
-
-# Last Updated (UTC): 2026-12-10 06:54
-
-# Last Updated (UTC): 2026-12-10 10:00
-
-# Last Updated (UTC): 2026-12-10 11:44
-
-# Last Updated (UTC): 2026-12-10 13:37
-
-# Last Updated (UTC): 2026-12-10 15:39
-
-# Last Updated (UTC): 2026-12-10 17:15
-
-# Last Updated (UTC): 2026-12-10 17:19
-
-# Last Updated (UTC): 2026-12-10 17:26
-
+# Last Updated (UTC): 2026-12-10 18:44
 #EXTINF:-1 tvg-name="STAR JALSHA HD (Ads Only)" tvg-logo="https://i.imgur.com/IlufzR5.png" group-title="👑 Admin",STAR JALSHA HD (Ads Only)
 https://yupptvcatchupire.yuppcdn.net/preview/starjalsha/1800.m3u8
 #EXTINF:-1 tvg-name="9X Tashan" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9X_TASHAN/images/LOGO_HD/image.png" group-title="🎵Music",9X Tashan
@@ -51,7 +30,7 @@ http://stream-144.zeno.fm/8wv4d8g4344tv?zs=OM6q0RfuRDi1X6Tty62qhA
 https://stream-140.zeno.fm/g372rxef798uv?zs=zMsr18fRTH-5eFy8qKIW-g
 #EXTINF:-1 tvg-name="ABC Radio (89.2) by TAPAS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📻 FM Radio",ABC Radio (89.2) by TAPAS
 http://ample-zeno-20.radiojar.com/aqs8z2kn944tv
-#EXTINF:-1 tvg-name="Bangla Plus" tvg-logo="https://i.imgur.com/XUnWcZF.png" group-title="📺 Entertainment 🇧🇩",Bangla Plus
+#EXTINF:-1 tvg-name="Bangla Plus" tvg-logo="https://s3.aynaott.com/storage/9531f970bb7abf30ac2a48f40838c3a1" group-title="📺 Entertainment 🇧🇩",Bangla Plus
 https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
 #EXTINF:-1 tvg-name="Enterr 10 Bangla" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ENTERR10_BANGLA/images/LOGO_HD/image.png" group-title="📺 Entertainment 🇧🇩",Enterr 10 Bangla
 https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8
@@ -69,11 +48,11 @@ https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
 http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8
 #EXTINF:-1 tvg-name="Enter10 Bangla HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_84d8cdc2c55c5d0ab996e8f30cbfdeae_goplay_thumbnail.jpg" group-title="📺 Entertainment 🇧🇩",Enter10 Bangla HD
 https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_240p/chunks.m3u8
-#EXTINF:-1 tvg-name="R Plus Gold" tvg-logo="https://i.imgur.com/XUnWcZF.png" group-title="📺 Entertainment 🇧🇩",R Plus Gold
+#EXTINF:-1 tvg-name="R Plus Gold" tvg-logo="https://s3.aynaott.com/storage/9531f970bb7abf30ac2a48f40838c3a1" group-title="📺 Entertainment 🇧🇩",R Plus Gold
 https://cdn.pishow.tv/ott/live/1231/master.m3u8
-#EXTINF:-1 tvg-name="IN | Bangla Jago TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bangla_Jago.png" group-title="📺 Entertainment 🇧🇩",IN | Bangla Jago TV
+#EXTINF:-1 tvg-name="IN | Bangla Jago TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_84d8cdc2c55c5d0ab996e8f30cbfdeae_goplay_thumbnail.jpg" group-title="📺 Entertainment 🇧🇩",IN | Bangla Jago TV
 https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
-#EXTINF:-1 tvg-name="IN | R Plus News" tvg-logo="https://i.imgur.com/XUnWcZF.png" group-title="📰 News",IN | R Plus News
+#EXTINF:-1 tvg-name="IN | R Plus News" tvg-logo="https://s3.aynaott.com/storage/9531f970bb7abf30ac2a48f40838c3a1" group-title="📰 News",IN | R Plus News
 https://tvsen1.aynaott.com/shn6jGTk/index.m3u8
 #EXTINF:-1 tvg-name="IN | TV9 Bangla" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_BANGLA/images/LOGO_HD/image.png" group-title="📺 Entertainment 🇧🇩",IN | TV9 Bangla
 https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8
@@ -155,7 +134,7 @@ https://30a-tv.com/music.m3u8
 https://d1nj4u39ja4cn0.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/FLS-MuxIP-CricketGold/418.m3u8
 #EXTINF:-1 tvg-name="MTRSPT" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mtrspt1.png" group-title="🏆 All Sports",MTRSPT
 https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8
-#EXTINF:-1 tvg-name="Star Maa Movies HD (720p)" tvg-logo="https://i.imgur.com/5c9PVS0.png" group-title="🎬 Movies",Star Maa Movies HD (720p)
+#EXTINF:-1 tvg-name="Star Maa Movies HD (720p)" tvg-logo="https://dtil.tmsimg.com/assets/s143826_ld_h15_aa.png?lock=720x540" group-title="🎬 Movies",Star Maa Movies HD (720p)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
 #EXTINF:-1 tvg-name="All Time Movies" tvg-logo="https://yt3.googleusercontent.com/U4INXhwmEUOABHoemQBpI6C9t4jb9iBmDvZ3ZT3lAb9Au_jVl32NL8XDpy-9cBjRJ2LP69Ovzg=s900-c-k-c0x00ffffff-no-rj" group-title="🎬 Movies",All Time Movies
 https://samitaorigin.tangotv.in/ALLTIMEMOVIES/SAMITAORIGIN/index.m3u8
@@ -195,7 +174,7 @@ https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
 #EXTINF:-1 tvg-name="South Station" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3800008CX_20260325T012316SQUARE.png" group-title="🎬 Movies",South Station
 https://cc-yw7ztecy8do3q.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yw7ztecy8do3q/SS_IN.m3u8
-#EXTINF:-1 tvg-name="Star Maa Movies" tvg-logo="https://i.imgur.com/5c9PVS0.png" group-title="🎬 Movies",Star Maa Movies
+#EXTINF:-1 tvg-name="Star Maa Movies" tvg-logo="https://dtil.tmsimg.com/assets/s143826_ld_h15_aa.png?lock=720x540" group-title="🎬 Movies",Star Maa Movies
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
 #EXTINF:-1 tvg-name="Zee Action" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/02/images_5e32e6ecbb7318bd197817154eaa4760_goplay_thumbnail.jpg" group-title="🎬 Movies",Zee Action
 https://drk6xq0vhn.gpcdn.net/hls/zee_action_y1kb7mn3xd8vr5w_720/index.m3u8
