@@ -10,7 +10,7 @@ from datetime import datetime, timezone
 # ১ থেকে ১০টি M3U সোর্স লিংক (সরাসরি লিংক বসান)
 # ==========================================
 M3U_SOURCES = [
-    "https://raw.githubusercontent.com/machinerys/Storage/refs/heads/main/playlists/working_all.m3u",  # 1
+    "https://raw.githubusercontent.com/machinerys/Storage-V2/refs/heads/main/playlists/working_all.m3u",  # 1
     "",  # 2
     "",  # 3
     "",  # 4
