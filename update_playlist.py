@@ -34,25 +34,29 @@ FORCE_CUSTOM_LOGO_ALWAYS = False
 UPDATE_CYCLE_RUN = True
 CUSTOM_LOGO_URL = "https://tinyurl.com/mr2dec8v"
 
-SIMILARITY_THRESHOLD = 0.82
+SIMILARITY_THRESHOLD = 0.78
 REQUEST_TIMEOUT = 8
 MAX_WORKERS = 20
-MIN_STREAM_BYTES = 512
+MIN_STREAM_BYTES = 1024
 VERIFY_HLS_SEGMENT = True
 
 DEAD_PAGE_MARKERS = (
     "<html",
     "<!doctype html",
+    "<script",
     "404 not found",
     "403 forbidden",
     "502 bad gateway",
     "503 service unavailable",
+    "504 gateway timeout",
     "stream offline",
     "channel offline",
+    "stream not found",
     "not available",
     "access denied",
     "token expired",
     "invalid token",
+    "geo blocked",
 )
 
 
@@ -112,12 +116,12 @@ def similarity_score(a: str, b: str) -> float:
 
     contains_bonus = 0.0
     if ca in cb or cb in ca:
-        contains_bonus = 0.08
+        contains_bonus = 0.10
 
-    score = max(seq_ratio, token_ratio * 0.92) + contains_bonus
+    score = max(seq_ratio, token_ratio * 0.94) + contains_bonus
 
     if bool("24" in na) != bool("24" in nb):
-        score -= 0.05
+        score -= 0.03
 
     return min(score, 1.0)
 
@@ -142,13 +146,13 @@ def _fetch_bytes(url: str, timeout: int = REQUEST_TIMEOUT) -> tuple[int, str, by
     headers = {
         "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
         "Accept": "*/*",
-        "Range": "bytes=0-8191",
+        "Range": "bytes=0-16383",
     }
     req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         status = getattr(resp, "status", None) or resp.getcode() or 0
         ctype = (resp.headers.get("Content-Type") or "").lower()
-        data = resp.read(8192)
+        data = resp.read(16384)
         return status, ctype, data
 
 
@@ -176,24 +180,30 @@ def _check_hls_playlist(base_url: str, text_sample: str) -> bool:
     if not VERIFY_HLS_SEGMENT:
         return True
 
-    first_uri = urllib.parse.urljoin(base_url, media_lines[0])
-    if not first_uri.startswith(("http://", "https://")):
-        return False
+    # প্রথম বা দ্বিতীয় মিডিয়া/প্লেলিস্ট URI যাচাই করা
+    candidates = media_lines[:2]
+    for raw_uri in candidates:
+        full_uri = urllib.parse.urljoin(base_url, raw_uri)
+        if not full_uri.startswith(("http://", "https://")):
+            continue
+        try:
+            seg_status, seg_ctype, seg_data = _fetch_bytes(full_uri, timeout=min(REQUEST_TIMEOUT, 6))
+            if seg_status not in (200, 206):
+                continue
+            if "text/html" in seg_ctype:
+                continue
+            if not seg_data or looks_like_fake_response(seg_data):
+                continue
+            if full_uri.lower().endswith(".m3u8") or "mpegurl" in seg_ctype:
+                seg_text = seg_data.decode("utf-8", errors="ignore")
+                if "#EXTM3U" in seg_text or "#EXTINF" in seg_text or "#EXT-X-" in seg_text:
+                    return True
+            elif len(seg_data) >= 256:
+                return True
+        except Exception:
+            continue
 
-    try:
-        seg_status, seg_ctype, seg_data = _fetch_bytes(first_uri, timeout=min(REQUEST_TIMEOUT, 6))
-        if seg_status not in (200, 206):
-            return False
-        if "text/html" in seg_ctype:
-            return False
-        if not seg_data or looks_like_fake_response(seg_data):
-            return False
-        if first_uri.lower().endswith(".m3u8") or "mpegurl" in seg_ctype:
-            seg_text = seg_data.decode("utf-8", errors="ignore")
-            return "#EXTM3U" in seg_text or "#EXTINF" in seg_text or "#EXT-X-" in seg_text
-        return len(seg_data) >= 64
-    except Exception:
-        return False
+    return False
 
 
 def _single_check(url: str) -> bool:
@@ -206,7 +216,7 @@ def _single_check(url: str) -> bool:
         status, ctype, data = _fetch_bytes(url, timeout=REQUEST_TIMEOUT)
         if status not in (200, 206):
             return False
-        if "text/html" in ctype:
+        if "text/html" in ctype or "application/json" in ctype:
             return False
         if not data or looks_like_fake_response(data):
             return False
@@ -225,7 +235,7 @@ def _single_check(url: str) -> bool:
 def is_working(url: str) -> bool:
     if not _single_check(url):
         return False
-    time.sleep(0.15)
+    time.sleep(0.2)
     return _single_check(url)
 
 
@@ -327,6 +337,9 @@ def main():
     working_count = len(entries) - len(dead_entries)
     print(f"✅ Working: {working_count} | 🔄 Dead / Need replacement: {len(dead_entries)}")
 
+    for de in dead_entries:
+        print(f"   🔻 Marked DEAD: [{de['group']}] {de['name']} -> {de['url']}")
+
     active_urls = [u.strip() for u in M3U_SOURCES[:10] if u and u.strip()]
     source_working = []
     source_logo_pool = []
@@ -363,7 +376,10 @@ def main():
             e["url"] = best_match["url"]
             if best_match.get("logo"):
                 e["logo"] = best_match["logo"]
-            print(f"   🔁 Replaced [{e['group']}] {e['name']} -> {best_match['name']} ({best_score:.0%})")
+            print(
+                f"   🔁 Replaced [{e['group']}] {e['name']} -> {best_match['name']} "
+                f"({best_score:.0%}) | New URL: {best_match['url']}"
+            )
         else:
             print(f"   ❌ No working match found for [{e['group']}] {e['name']} (kept existing)")
 
