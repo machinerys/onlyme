@@ -3,7 +3,6 @@ from difflib import SequenceMatcher
 import os
 import re
 import time
-import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
@@ -34,54 +33,50 @@ FORCE_CUSTOM_LOGO_ALWAYS = False
 UPDATE_CYCLE_RUN = True
 CUSTOM_LOGO_URL = "https://tinyurl.com/mr2dec8v"
 
-SIMILARITY_THRESHOLD = 0.78
-REQUEST_TIMEOUT = 8
+SIMILARITY_THRESHOLD = 0.82
+REQUEST_TIMEOUT = 7
 MAX_WORKERS = 20
-MIN_STREAM_BYTES = 1024
-VERIFY_HLS_SEGMENT = True
 
 DEAD_PAGE_MARKERS = (
     "<html",
     "<!doctype html",
-    "<script",
     "404 not found",
     "403 forbidden",
-    "502 bad gateway",
-    "503 service unavailable",
-    "504 gateway timeout",
     "stream offline",
     "channel offline",
-    "stream not found",
-    "not available",
     "access denied",
     "token expired",
     "invalid token",
-    "geo blocked",
 )
 
 
 def clean_text(text: str) -> str:
     t = (text or "").lower()
 
+    # শুরুর দেশের/ক্যাটাগরির প্রিফিক্স যেমন "IN | Bangla Jago TV" বা "ENT | Dangal TV"
     t = re.sub(
         r"^\s*(in|bd|en|uk|us|pk|ae|sa|ent|news|sports|movies|kids|music|bangla|hindi)\s*[\|\:\-\/]+\s*",
         " ",
         t,
     )
+    # মাঝখানে বা শেষে থাকা "| ..." অংশ তুলনার জন্য সরানো
     t = re.sub(r"\s*\|.*$", " ", t)
 
+    # বন্ধনীর ভেতরে থাকা কোয়ালিটি/রেজোলিউশন ট্যাগ
     t = re.sub(
         r"[\(\[\{]\s*(1080p?|1080i|720p?|480p?|576i?|2160p?|4k|fhd|hd|sd|uhd)\s*[\)\]\}]",
         " ",
         t,
     )
 
+    # রেজোলিউশন, কোয়ালিটি ও বাড়তি শব্দ (যেমন music, live, tv, channel)
     t = re.sub(
         r"\b(1080p|1080i|1080|720p|720|480p|576i|2160p|hd|fhd|uhd|4k|sd|hevc|h265|live|bd|tv|channel|music)\b",
         " ",
         t,
     )
 
+    # আলাদা শব্দ হিসেবে থাকা একক/সংক্ষিপ্ত প্রিফিক্স কোড (যেমন "r", "in", "en")
     t = re.sub(r"\b(in|en|bd|r)\b", " ", t)
 
     t = re.sub(r"[^a-z0-9]+", " ", t)
@@ -116,12 +111,12 @@ def similarity_score(a: str, b: str) -> float:
 
     contains_bonus = 0.0
     if ca in cb or cb in ca:
-        contains_bonus = 0.10
+        contains_bonus = 0.08
 
-    score = max(seq_ratio, token_ratio * 0.94) + contains_bonus
+    score = max(seq_ratio, token_ratio * 0.92) + contains_bonus
 
     if bool("24" in na) != bool("24" in nb):
-        score -= 0.03
+        score -= 0.05
 
     return min(score, 1.0)
 
@@ -142,101 +137,57 @@ def looks_like_fake_response(raw_bytes: bytes) -> bool:
     return any(marker in sample for marker in DEAD_PAGE_MARKERS)
 
 
-def _fetch_bytes(url: str, timeout: int = REQUEST_TIMEOUT) -> tuple[int, str, bytes]:
-    headers = {
-        "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
-        "Accept": "*/*",
-        "Range": "bytes=0-16383",
-    }
-    req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        status = getattr(resp, "status", None) or resp.getcode() or 0
-        ctype = (resp.headers.get("Content-Type") or "").lower()
-        data = resp.read(16384)
-        return status, ctype, data
-
-
-def _check_hls_playlist(base_url: str, text_sample: str) -> bool:
-    if not text_sample.strip():
-        return False
-
-    has_tag = (
-        "#EXTM3U" in text_sample
-        or "#EXTINF" in text_sample
-        or "#EXT-X-STREAM-INF" in text_sample
-        or "#EXT-X-TARGETDURATION" in text_sample
-    )
-    if not has_tag:
-        return False
-
-    media_lines = [
-        ln.strip()
-        for ln in text_sample.splitlines()
-        if ln.strip() and not ln.strip().startswith("#")
-    ]
-    if not media_lines:
-        return False
-
-    if not VERIFY_HLS_SEGMENT:
-        return True
-
-    # প্রথম বা দ্বিতীয় মিডিয়া/প্লেলিস্ট URI যাচাই করা
-    candidates = media_lines[:2]
-    for raw_uri in candidates:
-        full_uri = urllib.parse.urljoin(base_url, raw_uri)
-        if not full_uri.startswith(("http://", "https://")):
-            continue
-        try:
-            seg_status, seg_ctype, seg_data = _fetch_bytes(full_uri, timeout=min(REQUEST_TIMEOUT, 6))
-            if seg_status not in (200, 206):
-                continue
-            if "text/html" in seg_ctype:
-                continue
-            if not seg_data or looks_like_fake_response(seg_data):
-                continue
-            if full_uri.lower().endswith(".m3u8") or "mpegurl" in seg_ctype:
-                seg_text = seg_data.decode("utf-8", errors="ignore")
-                if "#EXTM3U" in seg_text or "#EXTINF" in seg_text or "#EXT-X-" in seg_text:
-                    return True
-            elif len(seg_data) >= 256:
-                return True
-        except Exception:
-            continue
-
-    return False
-
-
-def _single_check(url: str) -> bool:
+def is_working(url: str) -> bool:
     if not url or not url.startswith(("http://", "https://")):
         return False
     if token_expired(url) or has_session_param(url):
         return False
 
+    headers = {
+        "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+        "Accept": "*/*",
+    }
+
     try:
-        status, ctype, data = _fetch_bytes(url, timeout=REQUEST_TIMEOUT)
-        if status not in (200, 206):
-            return False
-        if "text/html" in ctype or "application/json" in ctype:
-            return False
-        if not data or looks_like_fake_response(data):
-            return False
+        req = urllib.request.Request(
+            url,
+            headers={**headers, "Range": "bytes=0-4096"},
+        )
+        with urllib.request.urlopen(req, timeout=REQUEST_TIMEOUT) as resp:
+            status = getattr(resp, "status", None) or resp.getcode()
+            if status not in (200, 206):
+                return False
 
-        text_sample = data.decode("utf-8", errors="ignore")
-        lower_url = url.lower()
+            ctype = (resp.headers.get("Content-Type") or "").lower()
+            if "text/html" in ctype:
+                return False
 
-        if ".m3u8" in lower_url or "mpegurl" in ctype or "#EXTM3U" in text_sample:
-            return _check_hls_playlist(url, text_sample)
+            data = resp.read(4096)
+            if not data or looks_like_fake_response(data):
+                return False
 
-        return len(data) >= MIN_STREAM_BYTES
+            text_sample = data.decode("utf-8", errors="ignore")
+            lower_url = url.lower()
+
+            if ".m3u8" in lower_url or "mpegurl" in ctype:
+                return (
+                    "#EXTM3U" in text_sample
+                    or "#EXTINF" in text_sample
+                    or "#EXT-X-" in text_sample
+                )
+
+            return len(data) >= 64
+    except Exception:
+        pass
+
+    try:
+        req = urllib.request.Request(url, method="HEAD", headers=headers)
+        with urllib.request.urlopen(req, timeout=REQUEST_TIMEOUT) as resp:
+            status = getattr(resp, "status", None) or resp.getcode()
+            ctype = (resp.headers.get("Content-Type") or "").lower()
+            return status == 200 and "text/html" not in ctype
     except Exception:
         return False
-
-
-def is_working(url: str) -> bool:
-    if not _single_check(url):
-        return False
-    time.sleep(0.2)
-    return _single_check(url)
 
 
 def parse_existing_playlist(path: str) -> tuple[list[str], list[dict]]:
@@ -275,6 +226,7 @@ def parse_existing_playlist(path: str) -> tuple[list[str], list[dict]]:
             entries.append({"name": name, "logo": logo, "group": group, "url": url})
         else:
             if not saw_first_extinf:
+                # পুরোনো জমা হওয়া "# Last Updated (UTC): ..." লাইনগুলো বাদ দেওয়া
                 if not re.match(r"^#\s*Last Updated\b", line, flags=re.IGNORECASE) and line:
                     header_lines.append(line)
             i += 1
@@ -325,7 +277,7 @@ def main():
 
     header_lines, entries = parse_existing_playlist(BASE_PLAYLIST_PATH)
     if not entries:
-        print(f"⚠️ {BASE_PLAYLIST_PATH} খালি বা পাওয়া যায়নি। আগে বেস প্লেলিস্ট ফাইল রাখুন।")
+        print(f"⚠️ {BASE_PLAYLIST_PATH} খালি বা পাওয়া যায়নি। আগে বেস প্লেলিস্ট ফাইল রাখুন।")
         return
 
     existing_urls = list({e["url"] for e in entries if e["url"]})
@@ -336,9 +288,6 @@ def main():
     dead_entries = [e for e in entries if not existing_status.get(e["url"], False)]
     working_count = len(entries) - len(dead_entries)
     print(f"✅ Working: {working_count} | 🔄 Dead / Need replacement: {len(dead_entries)}")
-
-    for de in dead_entries:
-        print(f"   🔻 Marked DEAD: [{de['group']}] {de['name']} -> {de['url']}")
 
     active_urls = [u.strip() for u in M3U_SOURCES[:10] if u and u.strip()]
     source_working = []
@@ -376,10 +325,7 @@ def main():
             e["url"] = best_match["url"]
             if best_match.get("logo"):
                 e["logo"] = best_match["logo"]
-            print(
-                f"   🔁 Replaced [{e['group']}] {e['name']} -> {best_match['name']} "
-                f"({best_score:.0%}) | New URL: {best_match['url']}"
-            )
+            print(f"   🔁 Replaced [{e['group']}] {e['name']} -> {best_match['name']} ({best_score:.0%})")
         else:
             print(f"   ❌ No working match found for [{e['group']}] {e['name']} (kept existing)")
 
