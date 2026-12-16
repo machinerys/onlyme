@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Updated (UTC): 2026-12-16 08:50
+# Last Updated (UTC): 2026-12-16 09:47
 #EXTINF:-1 tvg-name="STAR JALSHA HD (Ads Only)" tvg-logo="https://i.imgur.com/IlufzR5.png" group-title="👑 Admin",STAR JALSHA HD (Ads Only)
 https://yupptvcatchupire.yuppcdn.net/preview/starjalsha/1800.m3u8
 #EXTINF:-1 tvg-name="9X Tashan" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9X_TASHAN/images/LOGO_HD/image.png" group-title="🎵Music",9X Tashan
@@ -122,7 +122,7 @@ http://146.59.253.52:8080/hindihitshd/index.m3u8
 http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
 #EXTINF:-1 tvg-name="TNT Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tnt-sports-1.png" group-title="🎵Music",TNT Music
 https://tntm.mediacdn.ru/cdn/tntmusic/playlist.m3u8
-#EXTINF:-1 tvg-name="WION" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-win.png" group-title="🎵Music",WION
+#EXTINF:-1 tvg-name="WION" tvg-logo="https://photos.prnewswire.com/prnfull/20161208/447017LOGO?max=500" group-title="🎵Music",WION
 https://d7x8z4yuq42qn.cloudfront.net/index_1.m3u8
 #EXTINF:-1 tvg-name="30A Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/30a-golf-kingdom.png" group-title="🎵Music",30A Music
 https://30a-tv.com/feeds/vidaa/golf.m3u8
@@ -165,7 +165,7 @@ https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 #EXTINF:-1 tvg-name="Sony Max 2" tvg-logo="https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540" group-title="🎬 Movies",Sony Max 2
 https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m.m3u8
 #EXTINF:-1 tvg-name="Sony Movies" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-movies-563051ab.png" group-title="🎬 Movies",Sony Movies
-https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8
+http://15.204.246.24:8080/SonyMoviesHD/index.m3u8
 #EXTINF:-1 tvg-name="Sony Pix" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/02/images_651fa871861df50c04ffe8046e94c946_goplay_thumbnail.jpg" group-title="🎬 Movies",Sony Pix
 https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
 #EXTINF:-1 tvg-name="South Station" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3800008CX_20260325T012316SQUARE.png" group-title="🎬 Movies",South Station
@@ -248,19 +248,19 @@ https://drive.google.com/uc?export=download&id=1V6LNrewnS4WeSF9n52EpPSeeUlKtoJJB
 https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/800.m3u8
 #EXTINF:-1 tvg-name="Jalsha Bangla BD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_84d8cdc2c55c5d0ab996e8f30cbfdeae_goplay_thumbnail.jpg" group-title="📺 Entertainment 🇧🇩",Jalsha Bangla BD
 https://dish.porosh.com.bd/hls/jalshabangla.m3u8
-#EXTINF:-1 tvg-name="Jalsha Movies" tvg-logo="https://i.imgur.com/25eWjX2.png" group-title="📺 Entertainment 🇧🇩",Jalsha Movies
-https://box.bbaria.net:8083/Jalsha_Movie/index.m3u8
+#EXTINF:-1 tvg-name="Jalsha Movies" tvg-logo="https://i.postimg.cc/zXPKJbF0/Jalsha-Movies.jpg" group-title="📺 Entertainment 🇧🇩",Jalsha Movies
+http://dvltv.cc:80/play/g6XbMkMeftOin-4aMoX8brev28eYfQakNVjwnzRDSt8/ts
 #EXTINF:-1 tvg-name="T Sports HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/t-sports.png" group-title="🏆 All Sports",T Sports HD
 https://tvsen5.aynaott.com/Tndtrtnudrnur/index.m3u8
 #EXTINF:-1 tvg-name="Boishakhi TV" tvg-logo="https://i.imgur.com/gxL05Y4.png" group-title="📺 Entertainment 🇧🇩",Boishakhi TV
 https://tvsen6.aynaott.com/cvnhkyoetRtWZM57/index.m3u8
 #EXTINF:-1 tvg-name="ATN Bangla" tvg-logo="https://i.imgur.com/vFpjggf.png" group-title="📺 Entertainment 🇧🇩",ATN Bangla
 https://tvsen5.aynaott.com/xftyxmxymnmyumytu/index.m3u8
-#EXTINF:-1 tvg-name="ATN News" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ANB_NEWS/images/LOGO_HD/image.png" group-title="📰 News",ATN News
+#EXTINF:-1 tvg-name="ATN News" tvg-logo="https://i.postimg.cc/c4JfyMwS/ATN-NEWS.png" group-title="📰 News",ATN News
 https://tvsen6.aynaott.com/da6WMXAksrtyhsysry/index.m3u8
 #EXTINF:-1 tvg-name="PBS Kids" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pbs-kids.png" group-title="👶 Kids",PBS Kids
 https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
-#EXTINF:-1 tvg-name="BTV CTG" tvg-logo="" group-title="📺 Entertainment 🇧🇩",BTV CTG
+#EXTINF:-1 tvg-name="BTV CTG" tvg-logo="https://s3.aynaott.com/storage/00da8a07fb26b2fb79359ee535e4c7bc" group-title="📺 Entertainment 🇧🇩",BTV CTG
 https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8
 #EXTINF:-1 tvg-name="BTV National" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/btv-national-2db28e10.png" group-title="📺 Entertainment 🇧🇩",BTV National
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
@@ -270,7 +270,7 @@ https://tvsen3.b-cdn.net/qUud8Nxs/index.m3u8
 https://tvsen5.aynaott.com/tgUzrtunsdrhnsn/index.m3u8
 #EXTINF:-1 tvg-name="Deepto TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/deepto-tv.png" group-title="📺 Entertainment 🇧🇩",Deepto TV
 https://nkafmbewiff.gpcdn.net/tile_6/master.m3u8
-#EXTINF:-1 tvg-name="Gazi TV (720p)" tvg-logo="" group-title="📺 Entertainment 🇧🇩",Gazi TV (720p)
+#EXTINF:-1 tvg-name="Gazi TV (720p)" tvg-logo="https://i.postimg.cc/rFYx80NJ/Gazi-TV.jpg" group-title="📺 Entertainment 🇧🇩",Gazi TV (720p)
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="My TV" tvg-logo="https://i.imgur.com/475qK5T.png" group-title="📺 Entertainment 🇧🇩",My TV
 https://tvsen6.aynaott.com/XMpHxfjhxdhxjh/index.m3u8
