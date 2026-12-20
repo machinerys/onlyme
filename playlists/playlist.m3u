@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Updated (UTC): 2026-12-20 12:38
+# Last Updated (UTC): 2026-12-20 14:44
 #EXTINF:-1 tvg-name="STAR JALSHA HD (Ads Only)" tvg-logo="https://i.imgur.com/IlufzR5.png" group-title="👑 Admin",STAR JALSHA HD (Ads Only)
 https://yupptvcatchupire.yuppcdn.net/preview/starjalsha/1800.m3u8
 #EXTINF:-1 tvg-name="9X Tashan" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9X_TASHAN/images/LOGO_HD/image.png" group-title="🎵Music",9X Tashan
@@ -72,7 +72,7 @@ https://web-ndtv24x7-uk.akamaized.net/hls/live/2109290/ndtv24x7uk/master.m3u8
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6cd2f649739a45ca9de1daf81cc7d0f2/index.m3u8
 #EXTINF:-1 tvg-name="NEWS | News24" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/news-24.png" group-title="📰 News",NEWS | News24
 https://amg13643-amg13643c1-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c1-amgplt0016/playlist.m3u8
-#EXTINF:-1 tvg-name="NEWS | Republic TV" tvg-logo="https://dtil.tmsimg.com/assets/s143724_ld_h15_aa.png?lock=720x540" group-title="📰 News",NEWS | Republic TV
+#EXTINF:-1 tvg-name="NEWS | Republic TV" tvg-logo="https://dtil.tmsimg.com/assets/s143723_ld_h15_aa.png?lock=720x540" group-title="📰 News",NEWS | Republic TV
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2e31d831f08640ff92f65003bdc89991/index.m3u8
 #EXTINF:-1 tvg-name="NEWS | ZEE BUSINESS" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00230YYJ.png?lock=720x540" group-title="📰 News",NEWS | ZEE BUSINESS
 https://dwby15d04agvq.cloudfront.net/index_1.m3u8
@@ -80,7 +80,7 @@ https://dwby15d04agvq.cloudfront.net/index_1.m3u8
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
 #EXTINF:-1 tvg-name="Hare Krsna TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Hare_Krsna_music.png" group-title="🛐 Religious",Hare Krsna TV
 https://airtelapp.shemaroo.com/harekrsnatv/smil:harekrsnatvadp.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="YRF Music HD" tvg-logo="https://i.imgur.com/mxx05Z9.png" group-title="🎵Music",YRF Music HD
+#EXTINF:-1 tvg-name="YRF Music HD" tvg-logo="https://i.imgur.com/pKj3F4M.png" group-title="🎵Music",YRF Music HD
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
 #EXTINF:-1 tvg-name="Somoy TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/somoy-tv.png" group-title="📺 Entertainment 🇧🇩",Somoy TV
 https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/422.ts
@@ -130,7 +130,7 @@ https://30a-tv.com/feeds/vidaa/golf.m3u8
 https://d1nj4u39ja4cn0.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/FLS-MuxIP-CricketGold/418.m3u8
 #EXTINF:-1 tvg-name="MTRSPT" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mtrspt1.png" group-title="🏆 All Sports",MTRSPT
 https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8
-#EXTINF:-1 tvg-name="Star Maa Movies HD (720p)" tvg-logo="https://dtil.tmsimg.com/assets/s143826_ld_h15_aa.png?lock=720x540" group-title="🎬 Movies",Star Maa Movies HD (720p)
+#EXTINF:-1 tvg-name="Star Maa Movies HD (720p)" tvg-logo="https://i.imgur.com/5c9PVS0.png" group-title="🎬 Movies",Star Maa Movies HD (720p)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
 #EXTINF:-1 tvg-name="All Time Movies" tvg-logo="https://yt3.googleusercontent.com/U4INXhwmEUOABHoemQBpI6C9t4jb9iBmDvZ3ZT3lAb9Au_jVl32NL8XDpy-9cBjRJ2LP69Ovzg=s900-c-k-c0x00ffffff-no-rj" group-title="🎬 Movies",All Time Movies
 https://samitaorigin.tangotv.in/ALLTIMEMOVIES/SAMITAORIGIN/index.m3u8
@@ -170,7 +170,7 @@ https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
 #EXTINF:-1 tvg-name="South Station" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3800008CX_20260325T012316SQUARE.png" group-title="🎬 Movies",South Station
 https://cc-yw7ztecy8do3q.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yw7ztecy8do3q/SS_IN.m3u8
-#EXTINF:-1 tvg-name="Star Maa Movies" tvg-logo="https://dtil.tmsimg.com/assets/s143826_ld_h15_aa.png?lock=720x540" group-title="🎬 Movies",Star Maa Movies
+#EXTINF:-1 tvg-name="Star Maa Movies" tvg-logo="https://i.imgur.com/5c9PVS0.png" group-title="🎬 Movies",Star Maa Movies
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
 #EXTINF:-1 tvg-name="Zee Action" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/02/images_5e32e6ecbb7318bd197817154eaa4760_goplay_thumbnail.jpg" group-title="🎬 Movies",Zee Action
 https://drk6xq0vhn.gpcdn.net/hls/zee_action_y1kb7mn3xd8vr5w_720/index.m3u8
@@ -226,7 +226,7 @@ https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
 #EXTINF:-1 tvg-name="Sun Bangla" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_84d8cdc2c55c5d0ab996e8f30cbfdeae_goplay_thumbnail.jpg" group-title="📺 Entertainment 🇧🇩",Sun Bangla
 https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
-#EXTINF:-1 tvg-name="Sony Aath" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/03/images_93f8b8cbe60ccb7ffe207dae00ca330a_goplay_thumbnail.jpg" group-title="📺 Entertainment 🇧🇩",Sony Aath
+#EXTINF:-1 tvg-name="Sony Aath" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_8/images/LOGO_HD/image.png" group-title="📺 Entertainment 🇧🇩",Sony Aath
 https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8
 #EXTINF:-1 tvg-name="Discover Pakistan" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discover-pakistan.png" group-title="🌍 Discovery",Discover Pakistan
 https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
