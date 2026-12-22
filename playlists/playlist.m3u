@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Updated (UTC): 2026-12-22 08:49
+# Last Updated (UTC): 2026-12-22 10:43
 #EXTINF:-1 tvg-name="STAR JALSHA HD (Ads Only)" tvg-logo="https://i.imgur.com/IlufzR5.png" group-title="👑 Admin",STAR JALSHA HD (Ads Only)
 https://yupptvcatchupire.yuppcdn.net/preview/starjalsha/1800.m3u8
 #EXTINF:-1 tvg-name="9X Tashan" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9X_TASHAN/images/LOGO_HD/image.png" group-title="🎵Music",9X Tashan
@@ -30,7 +30,7 @@ http://stream-144.zeno.fm/8wv4d8g4344tv?zs=OM6q0RfuRDi1X6Tty62qhA
 https://stream-140.zeno.fm/g372rxef798uv?zs=zMsr18fRTH-5eFy8qKIW-g
 #EXTINF:-1 tvg-name="ABC Radio (89.2) by TAPAS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📻 FM Radio",ABC Radio (89.2) by TAPAS
 http://ample-zeno-20.radiojar.com/aqs8z2kn944tv
-#EXTINF:-1 tvg-name="Bangla Plus" tvg-logo="https://i.imgur.com/XUnWcZF.png" group-title="📺 Entertainment 🇧🇩",Bangla Plus
+#EXTINF:-1 tvg-name="Bangla Plus" tvg-logo="https://s3.aynaott.com/storage/9531f970bb7abf30ac2a48f40838c3a1" group-title="📺 Entertainment 🇧🇩",Bangla Plus
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5dcc9dc-3a33-4b19-a361-5a5b3aa022f7/index.m3u8
 #EXTINF:-1 tvg-name="Enterr 10 Bangla" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ENTERR10_BANGLA/images/LOGO_HD/image.png" group-title="📺 Entertainment 🇧🇩",Enterr 10 Bangla
 https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8
@@ -44,11 +44,11 @@ https://yupptvcatchupire.yuppcdn.net/preview/zeebangla/2500.m3u8
 https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
 #EXTINF:-1 tvg-name="beIN sports Xtra" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-xtra.png" group-title="🏆 All Sports",beIN sports Xtra
 https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
-#EXTINF:-1 tvg-name="R Plus Gold" tvg-logo="https://i.imgur.com/XUnWcZF.png" group-title="📺 Entertainment 🇧🇩",R Plus Gold
+#EXTINF:-1 tvg-name="R Plus Gold" tvg-logo="https://s3.aynaott.com/storage/9531f970bb7abf30ac2a48f40838c3a1" group-title="📺 Entertainment 🇧🇩",R Plus Gold
 https://cdn.pishow.tv/ott/live/1231/master.m3u8
 #EXTINF:-1 tvg-name="IN | Bangla Jago TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bangla_Jago.png" group-title="📺 Entertainment 🇧🇩",IN | Bangla Jago TV
 https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8
-#EXTINF:-1 tvg-name="IN | R Plus News" tvg-logo="https://i.imgur.com/XUnWcZF.png" group-title="📰 News",IN | R Plus News
+#EXTINF:-1 tvg-name="IN | R Plus News" tvg-logo="https://s3.aynaott.com/storage/9531f970bb7abf30ac2a48f40838c3a1" group-title="📰 News",IN | R Plus News
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5dcc9dc-3a33-4b19-a361-5a5b3aa022f7/index.m3u8
 #EXTINF:-1 tvg-name="IN | TV9 Bangla" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_BANGLA/images/LOGO_HD/image.png" group-title="📺 Entertainment 🇧🇩",IN | TV9 Bangla
 https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8
@@ -96,7 +96,7 @@ https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/mohona_tv.m3u8
 #EXTINF:-1 tvg-name="Channel 9 HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_9fa03e906b25728464d41d9537da5068_goplay_bangla_logopsd_0012_channel_9.jpg" group-title="📺 Entertainment 🇧🇩",Channel 9 HD
 https://drk6xq0vhn.gpcdn.net/hls/channel_9.m3u8
-#EXTINF:-1 tvg-name="SRK TV" tvg-logo="https://asset.bioscopelive.com/uploads/images/2025/08/11/thumbnail_backgrounds_01b5b56aa2e80823f23cc9d708141d1a_goplay_srk_tv_landscape.jpg" group-title="📺 Entertainment 🇧🇩",SRK TV
+#EXTINF:-1 tvg-name="SRK TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/srk.png" group-title="📺 Entertainment 🇧🇩",SRK TV
 https://srktv.net/srktvhls/cdnlive_srktv.m3u8
 #EXTINF:-1 tvg-name="Drama 24" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/05/thumbnails_4835987e1ae186e2337c959173f24bb2_goplay_thumbnail_copy.jpg" group-title="📺 Entertainment 🇧🇩",Drama 24
 https://vods2.aynaott.com/gseriesDrama/tracks-v1a1/mono.ts.m3u8
@@ -140,7 +140,7 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8
 #EXTINF:-1 tvg-name="B4U Bhojpuri" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/10/29/images_be71047d1656bbe5e92f232132bdeea5_goplay_thumbnail.jpg" group-title="🎬 Movies",B4U Bhojpuri
 https://mumt05.tangotv.in/87NeALx2B4UBHOJPURI/index.m3u8
-#EXTINF:-1 tvg-name="B4U Bhojpuri Plus" tvg-logo="https://i.imgur.com/XUnWcZF.png" group-title="🎬 Movies",B4U Bhojpuri Plus
+#EXTINF:-1 tvg-name="B4U Bhojpuri Plus" tvg-logo="https://s3.aynaott.com/storage/9531f970bb7abf30ac2a48f40838c3a1" group-title="🎬 Movies",B4U Bhojpuri Plus
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5dcc9dc-3a33-4b19-a361-5a5b3aa022f7/index.m3u8
 #EXTINF:-1 tvg-name="B4U Movies" tvg-logo="https://i.imgur.com/M9kMFJl.png" group-title="🎬 Movies",B4U Movies
 https://cdn.pishow.tv/ott/live/419/master.m3u8
@@ -190,17 +190,17 @@ https://stream.ottlive.co.in/aryatvtamil/index.m3u8
 http://163.61.226.31:9981/stream/channelid/494430938?profile=pass
 #EXTINF:-1 tvg-name="Dhool TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DhoolTV.png" group-title="🎵Music",Dhool TV
 https://d1msejlow1t3l4.cloudfront.net/fta/subhartitv/playlist.m3u8
-#EXTINF:-1 tvg-name="ESPN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn.png" group-title="🏆 All Sports",ESPN
+#EXTINF:-1 tvg-name="ESPN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn-2-united-states-7a4d2daafc.png" group-title="🏆 All Sports",ESPN
 http://45.167.1.136:8000/play/a02k
-#EXTINF:-1 tvg-name="ESPN 3" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn.png" group-title="🏆 All Sports",ESPN 3
+#EXTINF:-1 tvg-name="ESPN 3" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn-3-latin-america-5d7066620a.png" group-title="🏆 All Sports",ESPN 3
 http://45.167.1.136:8000/play/a02k
-#EXTINF:-1 tvg-name="ESPN 4" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn.png" group-title="🏆 All Sports",ESPN 4
+#EXTINF:-1 tvg-name="ESPN 4" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn-4-latin-america-36fdd20088255ff1effc.png" group-title="🏆 All Sports",ESPN 4
 http://45.167.1.136:8000/play/a02l
-#EXTINF:-1 tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn.png" group-title="🏆 All Sports",ESPN 5
+#EXTINF:-1 tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn-5-latin-america-9728fabc58979185abf9.png" group-title="🏆 All Sports",ESPN 5
 http://45.167.1.136:8000/play/a04g
-#EXTINF:-1 tvg-name="ESPN 6" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn.png" group-title="🏆 All Sports",ESPN 6
+#EXTINF:-1 tvg-name="ESPN 6" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn-6-latin-america-d2cb135b2b4f86ef5cd3.png" group-title="🏆 All Sports",ESPN 6
 http://45.167.1.136:8000/play/a06d
-#EXTINF:-1 tvg-name="ESPN 7" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn.png" group-title="🏆 All Sports",ESPN 7
+#EXTINF:-1 tvg-name="ESPN 7" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn-7-latin-america-3a4d413a781020f658a6.png" group-title="🏆 All Sports",ESPN 7
 http://181.205.130.194:4000/play/a07j
 #EXTINF:-1 tvg-name="Euro Sport 1 Romania" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/10/29/images_bbc57bd68e73739fc9f47ccbfe6ab5b0_goplay_thumbnail1.jpg" group-title="🏆 All Sports",Euro Sport 1 Romania
 https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
@@ -216,7 +216,7 @@ https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
 #EXTINF:-1 tvg-name="Sony Sports Ten 2" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_92ae3e1f9f72a23d7435dc75a32c98bf_goplay_thumbnail_0002_sony_sports_ten_2_hd.jpg" group-title="🏆 All Sports",Sony Sports Ten 2
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
-#EXTINF:-1 tvg-name="Sony Sports Ten 3" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sports-ten-3-hindi.png" group-title="🏆 All Sports",Sony Sports Ten 3
+#EXTINF:-1 tvg-name="Sony Sports Ten 3" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ten-sports-pakistan-34682c032cf2dc5d12e9.png" group-title="🏆 All Sports",Sony Sports Ten 3
 https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98.ts
 #EXTINF:-1 tvg-name="Sony Sports Ten 5" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_35c210582ce0f2725636ea0b92623692_goplay_thumbnail_0008_sony_sports_ten_5_hd.jpg" group-title="🏆 All Sports",Sony Sports Ten 5
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
