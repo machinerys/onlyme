@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Updated (UTC): 2026-12-28 20:34
+# Last Updated (UTC): 2026-12-28 22:35
 #EXTINF:-1 tvg-name="STAR JALSHA HD (Ads Only)" tvg-logo="https://i.imgur.com/IlufzR5.png" group-title="👑 Admin",STAR JALSHA HD (Ads Only)
 https://yupptvcatchupire.yuppcdn.net/preview/starjalsha/1800.m3u8
 #EXTINF:-1 tvg-name="9X Tashan" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9X_TASHAN/images/LOGO_HD/image.png" group-title="🎵Music",9X Tashan
@@ -133,13 +133,13 @@ https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg0287
 #EXTINF:-1 tvg-name="Star Maa Movies HD (720p)" tvg-logo="https://i.imgur.com/5c9PVS0.png" group-title="🎬 Movies",Star Maa Movies HD (720p)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
 #EXTINF:-1 tvg-name="All Time Movies" tvg-logo="https://yt3.googleusercontent.com/U4INXhwmEUOABHoemQBpI6C9t4jb9iBmDvZ3ZT3lAb9Au_jVl32NL8XDpy-9cBjRJ2LP69Ovzg=s900-c-k-c0x00ffffff-no-rj" group-title="🎬 Movies",All Time Movies
-https://samitaorigin.tangotv.in/ALLTIMEMOVIES/SAMITAORIGIN/index.m3u8
+https://fta.ektv.in/live/54/54_0.m3u8
 #EXTINF:-1 tvg-name="Asianet Cinema" tvg-logo="https://i.imgur.com/Wv7MOzg.png" group-title="🎬 Movies",Asianet Cinema
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u8
 #EXTINF:-1 tvg-name="Asianet Movies" tvg-logo="https://i.imgur.com/Wv7MOzg.png" group-title="🎬 Movies",Asianet Movies
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8
 #EXTINF:-1 tvg-name="B4U Bhojpuri" tvg-logo="https://i.imgur.com/NwOQUDp.png" group-title="🎬 Movies",B4U Bhojpuri
-https://mumt05.tangotv.in/87NeALx2B4UBHOJPURI/index.m3u8
+https://p-tr1.planetcast.in/B4U_Bhojpuri/master.m3u8
 #EXTINF:-1 tvg-name="B4U Bhojpuri Plus" tvg-logo="https://i.imgur.com/NwOQUDp.png" group-title="🎬 Movies",B4U Bhojpuri Plus
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5dcc9dc-3a33-4b19-a361-5a5b3aa022f7/index.m3u8
 #EXTINF:-1 tvg-name="B4U Movies" tvg-logo="https://i.imgur.com/M9kMFJl.png" group-title="🎬 Movies",B4U Movies
@@ -159,7 +159,7 @@ https://cdn.pishow.tv/ott/live/1460/master.m3u8
 #EXTINF:-1 tvg-name="Goldmines Movies" tvg-logo="https://dtil.tmsimg.com/assets/s142881_ld_h15_aa.png?lock=720x540" group-title="🎬 Movies",Goldmines Movies
 https://cdn.pishow.tv/ott/live/1461/master.m3u8
 #EXTINF:-1 tvg-name="Goldmines Bollywood" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines.png" group-title="🎬 Movies",Goldmines Bollywood
-https://streams.tangotv.in/GOLDMINESBOLLYWOOD/ORIGIN/index.m3u8
+https://tvsen3.aynaott.com/VamXuQH8/index.m3u8
 #EXTINF:-1 tvg-name="Sony Max" tvg-logo="https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540" group-title="🎬 Movies",Sony Max
 https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 #EXTINF:-1 tvg-name="Sony Max 2" tvg-logo="https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540" group-title="🎬 Movies",Sony Max 2
@@ -183,7 +183,7 @@ https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8
 #EXTINF:-1 tvg-name="7S Music" tvg-logo="https://i.imgur.com/zDiIhdN.png" group-title="🎵Music",7S Music
 https://cdn.pishow.tv/ott/live/1257/master.m3u8
 #EXTINF:-1 tvg-name="7X Punjabi" tvg-logo="https://papaji.freetvindia.com/media/PunjabiTV.png" group-title="🎵Music",7X Punjabi
-https://samitaorigin.tangotv.in/PUNJABITV/SAMITAORIGIN/index.m3u8
+https://7xshreeshyam.akamaized.net/7XPunjabi/index.m3u8
 #EXTINF:-1 tvg-name="Aaryaa TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/aryatvtamil.png" group-title="🎵Music",Aaryaa TV
 https://stream.ottlive.co.in/aryatvtamil/index.m3u8
 #EXTINF:-1 tvg-name="B4U Music" tvg-logo="https://dtil.tmsimg.com/assets/s158141_ld_h15_aa.png?lock=720x540" group-title="🎵Music",B4U Music
